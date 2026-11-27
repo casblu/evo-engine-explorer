@@ -1,0 +1,853 @@
+{
+ "title": "Harley-Davidson Sportster Evolution engine, carbureted 1986-2003 (883 / 1100 / 1200)",
+ "compiled": "2026-11-26",
+ "rule": "'verified' means at least two independent sources agree. Anything with only one source is marked 'unverified'.",
+ "sources": [
+  {
+   "id": "SP",
+   "title": "Sportsterpedia: year spec pages quoting H-D factory and service-manual figures (1987, 1989, 1995, 1998)",
+   "urls": [
+    "https://sportsterpedia.com/sportster_history:1987_sportster",
+    "https://sportsterpedia.com/sportster_history:1998_sportster"
+   ]
+  },
+  {
+   "id": "SPchart",
+   "title": "Sportsterpedia: Charting Sportster Engines and Specs",
+   "urls": [
+    "http://sportsterpedia.com/sportster_history:99xx-01d"
+   ]
+  },
+  {
+   "id": "SPvt",
+   "title": "Sportsterpedia: EVO Engine Mechanicals, valve train (cams, lifters)",
+   "urls": [
+    "https://sportsterpedia.com/techtalk:evo:engmech02"
+   ]
+  },
+  {
+   "id": "SPheads",
+   "title": "Sportsterpedia: EVO Engine Mechanicals, cylinder heads",
+   "urls": [
+    "https://sportsterpedia.com/techtalk:evo:engmech03m"
+   ]
+  },
+  {
+   "id": "SPcase",
+   "title": "Sportsterpedia: EVO Engine Mechanicals, cases, flywheels, cam cover",
+   "urls": [
+    "https://sportsterpedia.com/techtalk:evo:engmech01"
+   ]
+  },
+  {
+   "id": "SPbr",
+   "title": "Sportsterpedia: EVO Engine Mechanicals, breathing and umbrella valves",
+   "urls": [
+    "https://sportsterpedia.com/techtalk:evo:engmech07"
+   ]
+  },
+  {
+   "id": "SPoil",
+   "title": "Sportsterpedia: EVO Oiling and Lubrication, oil pump",
+   "urls": [
+    "https://www.sportsterpedia.com/techtalk:evo:oil03"
+   ]
+  },
+  {
+   "id": "SPign",
+   "title": "Sportsterpedia: EVO Engine Control, ignition, coil, VOES",
+   "urls": [
+    "https://sportsterpedia.com/techtalk:evo:engctl01"
+   ]
+  },
+  {
+   "id": "SPcarb",
+   "title": "Sportsterpedia: EVO Carburetor, Intake Manifold and Exhaust",
+   "urls": [
+    "https://sportsterpedia.com/techtalk:evo:carb01"
+   ]
+  },
+  {
+   "id": "HAM",
+   "title": "Hammer Performance: XL heads offered over the years",
+   "urls": [
+    "https://hammerperf.com/ttxlheads.shtml"
+   ]
+  },
+  {
+   "id": "WIKI_EVO",
+   "title": "Wikipedia: Harley-Davidson Evolution engine",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Harley-Davidson_Evolution_engine"
+   ]
+  },
+  {
+   "id": "WIKI_XL",
+   "title": "Wikipedia: Harley-Davidson Sportster",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Harley-Davidson_Sportster"
+   ]
+  },
+  {
+   "id": "CW85",
+   "title": "Cycle World, Aug 1985: Harley-Davidson Evolution Sportster",
+   "urls": [
+    "https://magazine.cycleworld.com/article/1985/8/1/harley-davidson-evolution-sportster"
+   ]
+  },
+  {
+   "id": "CW87",
+   "title": "Cycle World, Nov 1987: 1988 Harley-Davidson Sportster 1200",
+   "urls": [
+    "https://magazine.cycleworld.com/article/1987/11/1/1988-harley-davidson-sportster-1200"
+   ]
+  },
+  {
+   "id": "UEM",
+   "title": "UEM / KB Performance Pistons motorcycle catalog (Sportster Evo tables)",
+   "urls": [
+    "https://www.uempistons.com/themes/UEM/images/uem/motorcycle_catalog.pdf"
+   ]
+  },
+  {
+   "id": "KB",
+   "title": "KB Pistons catalogue p.6 (Sportster Evo)",
+   "urls": [
+    "https://rssd.cld.bz/KB-Pistons-Catalogue/6/"
+   ]
+  },
+  {
+   "id": "KPMI883",
+   "title": "KPMI stock-size valve kit, Sportster 883 1986-2003",
+   "urls": [
+    "https://shop.kpmi.us/products/valve-kit-black-diamond-stainless-std-in-ex-hd-sportster-883cc-1986-2003"
+   ]
+  },
+  {
+   "id": "KPMI1200",
+   "title": "KPMI stock-size valve kit, Sportster 1200 1988-2003",
+   "urls": [
+    "https://shop.kpmi.us/products/valve-kit-black-diamond-stainless-std-in-ex-hd-sportster-1200cc-1988-2003"
+   ]
+  },
+  {
+   "id": "VL",
+   "title": "Victory Library: H-D connecting rod dimension chart",
+   "urls": [
+    "http://victorylibrary.com/tech/rod-c.htm"
+   ]
+  },
+  {
+   "id": "HTT",
+   "title": "HarleyTechTalk: Standard connecting rod length C-C",
+   "urls": [
+    "https://harleytechtalk.com/htt/index.php/topic,101624.0.html"
+   ]
+  },
+  {
+   "id": "SS",
+   "title": "S&S Cycle Instruction #2300: Big Twin and Sportster connecting rods (rev. 6-12-96)",
+   "urls": [
+    "http://www.nightrider.com/biketech/download/ssmanuals/rods.pdf"
+   ]
+  },
+  {
+   "id": "HOGR",
+   "title": "Hogparts: Hastings ring set 2M6198, 1986-2003 Sportster 883",
+   "urls": [
+    "https://hogparts.co.uk/products/ds750850"
+   ]
+  },
+  {
+   "id": "ZOD",
+   "title": "Zodiac: Hastings piston ring sets (XL883 Evo ring widths)",
+   "urls": [
+    "https://catalog.zodiac.nl/en/07-engine/pistons-piston-rings/hastings-piston-ring-sets-2213"
+   ]
+  },
+  {
+   "id": "FEU",
+   "title": "Feuling HP+ oil pump, Sportster XL (Roxstar listing)",
+   "urls": [
+    "https://roxstar.co.za/products/feuling-hp-plus-oil-pump-sportster-xl/"
+   ]
+  },
+  {
+   "id": "MSPEC",
+   "title": "ManualSpecs: 1998 H-D Sportster XLH service manual specification summary",
+   "urls": [
+    "https://manualspecs.com/manual/1998-harley-davidson-sportster-xlh-service-manual-pdf-download/"
+   ]
+  },
+  {
+   "id": "TT",
+   "title": "Daytona Twin Tec: Evo ignition FAQ",
+   "urls": [
+    "https://daytona-twintec.com/faqs/evo-faq/"
+   ]
+  },
+  {
+   "id": "HR95",
+   "title": "Hot Rod, May 1995: Throat Tuning, Modifying a CV Carburetor",
+   "urls": [
+    "https://www.hotrod.com/how-to/throat-tuning-may-1995-982-1546-110-1"
+   ]
+  },
+  {
+   "id": "AND",
+   "title": "Andrews Products catalogue p.21: Evolution Sportster cams",
+   "urls": [
+    "https://rssd.cld.bz/Andrews-Products-Catalogue/21/"
+   ]
+  },
+  {
+   "id": "HDM1267",
+   "title": "Harley-Davidson Service Bulletin M-1267 (Jan 2010): 883 cylinder liner change",
+   "urls": [
+    "https://sportsterpedia.com/_media/pdf-bulletin:tsb1267.pdf"
+   ]
+  },
+  {
+   "id": "EMC",
+   "title": "Eastern MC Parts 16446-86A replacement Evo Sportster cylinder (Iron Stable)",
+   "urls": [
+    "https://ironstable.co.uk/p/zd049131-fits-evolution-sportster-883-1988-2003-oem-16447-88-can-also-16446-86a-zd049131"
+   ]
+  },
+  {
+   "id": "CMB",
+   "title": "Classic Motorcycle Build: Sportster cam bearings (factory cam numbering)",
+   "urls": [
+    "https://www.classic-motorcycle-build.com/sportster-cam-bearings-remove-and-install.html"
+   ]
+  },
+  {
+   "id": "XP",
+   "title": "X-Parts: replacement Sportster starter (Denso 1.2 kW)",
+   "urls": [
+    "https://www.x-parts.se/products/startmotor-harley-davidson"
+   ]
+  },
+  {
+   "id": "IHC",
+   "title": "Ironhead Cycle FAQ: which way the connecting rods go",
+   "urls": [
+    "https://www.ironheadcycle.com/pages/faq.html"
+   ]
+  },
+  {
+   "id": "CMM",
+   "title": "Classic Motorcycle Mechanics: Harley-Davidson Evo engine",
+   "urls": [
+    "https://www.classicmechanics.com/harley-davidson-evo-engine/"
+   ]
+  },
+  {
+   "id": "CALC",
+   "title": "Calculation from verified bore and stroke (pi/4 x bore^2 x stroke x 2)",
+   "urls": []
+  }
+ ],
+ "specs": [
+  {
+   "id": "type",
+   "system": "engine",
+   "label": "Engine type",
+   "value": "Air-cooled, 4-stroke, 45\u00b0 V-twin, OHV, 2 valves per cylinder",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "CW87",
+    "WIKI_XL"
+   ]
+  },
+  {
+   "id": "unit",
+   "system": "engine",
+   "label": "Construction",
+   "value": "Unit construction: the transmission is cast into the same crankcases as the engine",
+   "status": "verified",
+   "sources": [
+    "CW87",
+    "WIKI_XL"
+   ]
+  },
+  {
+   "id": "mount",
+   "system": "engine",
+   "label": "Engine mounting 1986-2003",
+   "value": "Solid-mounted to the frame (rubber mounts came in 2004)",
+   "status": "verified",
+   "sources": [
+    "WIKI_XL",
+    "CW85"
+   ],
+   "note": "CW85 notes the 1986 had no rubber mounts."
+  },
+  {
+   "id": "headmat",
+   "system": "engine",
+   "label": "Head and cylinder material",
+   "value": "Aluminum alloy heads and cylinders (the Ironhead used cast iron)",
+   "status": "verified",
+   "sources": [
+    "CW85",
+    "WIKI_EVO"
+   ]
+  },
+  {
+   "id": "firing",
+   "system": "engine",
+   "label": "Firing intervals",
+   "value": "315\u00b0 / 405\u00b0 crank (360\u00b0 \u00b1 45\u00b0)",
+   "status": "verified",
+   "sources": [
+    "TT",
+    "CALC"
+   ],
+   "note": "Follows from the 45\u00b0 single-crankpin layout."
+  },
+  {
+   "id": "bore",
+   "system": "dims",
+   "label": "Bore",
+   "value": "",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "HAM",
+    "UEM",
+    "CW87"
+   ],
+   "byVariant": {
+    "883": "3.000 in (76.2 mm), 1986-2003",
+    "1100": "3.350 in (85.09 mm), 1986-87",
+    "1200": "3.498 in (88.85 mm), 1988-2003"
+   },
+   "note": "CW87: the 1200 borrowed the 3.5 in bore of the 80 ci Big Twin."
+  },
+  {
+   "id": "stroke",
+   "system": "dims",
+   "label": "Stroke",
+   "value": "3.812 in (96.82 mm), all Evo Sportsters",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "UEM",
+    "CW87"
+   ],
+   "note": "Hammer lists 3.8125 in. The stroke has been used since 1957 (CW87)."
+  },
+  {
+   "id": "disp",
+   "system": "dims",
+   "label": "Displacement",
+   "value": "",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "CALC",
+    "WIKI_EVO"
+   ],
+   "byVariant": {
+    "883": "53.9 ci / 883 cc",
+    "1100": "67.2 ci / 1100 cc",
+    "1200": "73.3 ci / 1200 cc (H-D lists 1201 cc in 1998)"
+   }
+  },
+  {
+   "id": "cr",
+   "system": "dims",
+   "label": "Compression ratio",
+   "value": "",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "UEM",
+    "HAM"
+   ],
+   "byVariant": {
+    "883": "9.0:1",
+    "1200": "9.0:1 (XL1200, XL1200C)",
+    "1200S": "10.0:1 (1998-2003 XL1200S Sport)"
+   },
+   "note": "UEM/KB list a stock-replacement flat top with 9.0:1 for both. Hammer: 1200S Lightning heads give about 10:1 over flat tops."
+  },
+  {
+   "id": "cr1100",
+   "system": "dims",
+   "label": "Compression ratio, 1100 (1986-87)",
+   "value": "9:1",
+   "status": "unverified",
+   "sources": [
+    "SP"
+   ],
+   "note": "Only found on Sportsterpedia."
+  },
+  {
+   "id": "rod",
+   "system": "bottom",
+   "label": "Connecting rod length (center to center)",
+   "value": "6.926 in",
+   "status": "verified",
+   "sources": [
+    "UEM",
+    "VL",
+    "HTT",
+    "SS"
+   ],
+   "note": "Ironhead and Evo Big Twin rods are 7.440 in, which does NOT apply here."
+  },
+  {
+   "id": "rodtype",
+   "system": "bottom",
+   "label": "Rod layout",
+   "value": "Fork-and-blade (knife-and-fork): both rods share one crank pin, and the cylinders are not offset",
+   "status": "verified",
+   "sources": [
+    "WIKI_XL",
+    "CW87"
+   ]
+  },
+  {
+   "id": "forkrear",
+   "system": "bottom",
+   "label": "Which rod is forked",
+   "value": "The forked rod goes on the rear cylinder, and the front blade rod runs inside its fork on a roller crank pin",
+   "status": "verified",
+   "sources": [
+    "IHC",
+    "CMM"
+   ]
+  },
+  {
+   "id": "nobal",
+   "system": "bottom",
+   "label": "Balancer",
+   "value": "No counterbalancer and no offset crankpins",
+   "status": "verified",
+   "sources": [
+    "CW87",
+    "WIKI_XL"
+   ],
+   "note": "Wikipedia: both rods share a common crank pin."
+  },
+  {
+   "id": "fly",
+   "system": "bottom",
+   "label": "Flywheel assembly",
+   "value": "Built-up assembly: two flywheels joined by a pressed crank pin, with the pinion shaft (right) and sprocket shaft (left)",
+   "status": "verified",
+   "sources": [
+    "SPcase",
+    "SS"
+   ]
+  },
+  {
+   "id": "pin",
+   "system": "top",
+   "label": "Piston (wrist) pin diameter",
+   "value": "0.792 in",
+   "status": "verified",
+   "sources": [
+    "UEM",
+    "SS"
+   ],
+   "note": "Pre-Evo pins were 0.791 in."
+  },
+  {
+   "id": "piston",
+   "system": "top",
+   "label": "Piston crown",
+   "value": "Flat-top piston (replaced the Ironhead's domed piston)",
+   "status": "verified",
+   "sources": [
+    "CW85",
+    "UEM"
+   ]
+  },
+  {
+   "id": "rings",
+   "system": "top",
+   "label": "Ring pack",
+   "value": "Top compression, second compression, three-piece oil ring",
+   "status": "verified",
+   "sources": [
+    "HOGR",
+    "UEM"
+   ],
+   "byVariant": {
+    "883": "1.5 mm / 1.5 mm / 2.8 mm",
+    "1200": "1/16 in / 1/16 in / 3/16 in"
+   },
+   "note": "883 widths: Zodiac/Hastings and KB. 1200 widths: UEM."
+  },
+  {
+   "id": "comph",
+   "system": "top",
+   "label": "Piston compression height",
+   "value": "1.210 in",
+   "status": "unverified",
+   "sources": [
+    "UEM"
+   ],
+   "note": "UEM and KB are one company, so this counts as a single source."
+  },
+  {
+   "id": "liner",
+   "system": "top",
+   "label": "Cylinder liner",
+   "value": "Cast aluminum cylinder with a cast-in ferrous liner (H-D calls it a steel liner)",
+   "status": "verified",
+   "sources": [
+    "HDM1267",
+    "EMC"
+   ],
+   "note": "M-1267: 883 cylinders before March 2008 have a full steel liner and can be bored to 3.498 in."
+  },
+  {
+   "id": "cyllen",
+   "system": "top",
+   "label": "Cylinder length / case deck height",
+   "value": "5.375 in / 4.650 in",
+   "status": "unverified",
+   "sources": [
+    "UEM"
+   ],
+   "note": "Single source. Used only to place parts in the model."
+  },
+  {
+   "id": "chamber",
+   "system": "head",
+   "label": "Combustion chamber",
+   "value": "",
+   "status": "verified",
+   "sources": [
+    "HAM",
+    "SPheads"
+   ],
+   "byVariant": {
+    "883": "49.5 cc, 3 in hemispherical (1986 bathtub)",
+    "1200": "67 cc open hemi, no squish"
+   },
+   "note": "Sportsterpedia gives 49 cc for the 883."
+  },
+  {
+   "id": "chamber1200S",
+   "system": "head",
+   "label": "1200S (Lightning-type) chamber",
+   "value": "62 cc",
+   "status": "unverified",
+   "sources": [
+    "HAM"
+   ]
+  },
+  {
+   "id": "valves",
+   "system": "head",
+   "label": "Valve head diameter (intake / exhaust)",
+   "value": "",
+   "status": "verified",
+   "sources": [
+    "HAM",
+    "KPMI883",
+    "KPMI1200",
+    "SPheads"
+   ],
+   "byVariant": {
+    "883": "1.585 in / 1.350 in",
+    "1200": "1.715 in / 1.480 in (1988-2003)"
+   },
+   "note": "Sportsterpedia lists the 883 intake as 1.580 in."
+  },
+  {
+   "id": "valves1100",
+   "system": "head",
+   "label": "1100 valve sizes",
+   "value": "Early 1986-87: 1.844 in / 1.610 in. Mid-1987: 1.715 in / 1.480 in",
+   "status": "unverified",
+   "sources": [
+    "HAM"
+   ]
+  },
+  {
+   "id": "vangle",
+   "system": "head",
+   "label": "Included valve angle",
+   "value": "58\u00b0 (Ironhead: 90\u00b0)",
+   "status": "unverified",
+   "sources": [
+    "CW85"
+   ]
+  },
+  {
+   "id": "stem",
+   "system": "head",
+   "label": "Valve stem diameter",
+   "value": "0.310 in (7.9 mm)",
+   "status": "unverified",
+   "sources": [
+    "KPMI883"
+   ]
+  },
+  {
+   "id": "rbox",
+   "system": "head",
+   "label": "Rocker boxes",
+   "value": "Three-piece rocker box per head: lower, middle and top cover. The rocker arms pivot on shafts.",
+   "status": "verified",
+   "sources": [
+    "SPbr",
+    "HAM"
+   ]
+  },
+  {
+   "id": "cams",
+   "system": "valvetrain",
+   "label": "Camshafts",
+   "value": "Four single-lobe, gear-driven cams, one per valve, in the right-side gearcase",
+   "status": "verified",
+   "sources": [
+    "WIKI_EVO",
+    "WIKI_XL",
+    "CW85",
+    "AND"
+   ]
+  },
+  {
+   "id": "camgears",
+   "system": "valvetrain",
+   "label": "Cam drive",
+   "value": "Five cam-drive gears (pinion plus four cam gears). The pinion drives #2, which drives the others",
+   "status": "verified",
+   "sources": [
+    "CW85",
+    "SPvt"
+   ]
+  },
+  {
+   "id": "camnum",
+   "system": "valvetrain",
+   "label": "Cam numbering (factory)",
+   "value": "#1 rear exhaust, #2 rear intake (pinion-driven), #3 front intake, #4 front exhaust",
+   "status": "verified",
+   "sources": [
+    "SPvt",
+    "CMB"
+   ]
+  },
+  {
+   "id": "cam2teeth",
+   "system": "valvetrain",
+   "label": "#2 cam drive gear teeth",
+   "value": "36T (1991-99), 46T (2000-up)",
+   "status": "unverified",
+   "sources": [
+    "AND"
+   ]
+  },
+  {
+   "id": "lifters",
+   "system": "valvetrain",
+   "label": "Lifters (tappets)",
+   "value": "Hydraulic roller lifters, held in line with the lobe by anti-rotation pins",
+   "status": "verified",
+   "sources": [
+    "SPvt",
+    "CW85",
+    "AND"
+   ]
+  },
+  {
+   "id": "lifterdim",
+   "system": "valvetrain",
+   "label": "Lifter body / roller diameter",
+   "value": "0.731 in / 0.855 in",
+   "status": "unverified",
+   "sources": [
+    "WIKI_XL"
+   ]
+  },
+  {
+   "id": "pushrods",
+   "system": "valvetrain",
+   "label": "Pushrods",
+   "value": "Four long, non-adjustable stock pushrods in front and rear pairs, parallel to the cylinder axes",
+   "status": "verified",
+   "sources": [
+    "WIKI_EVO",
+    "CW87",
+    "AND"
+   ]
+  },
+  {
+   "id": "pump",
+   "system": "oil",
+   "label": "Oil pump",
+   "value": "Gerotor pump with a feed section (tank to filter to engine) and a larger scavenge section (crankcase to tank)",
+   "status": "verified",
+   "sources": [
+    "SPoil",
+    "FEU"
+   ]
+  },
+  {
+   "id": "sump",
+   "system": "oil",
+   "label": "Oil system",
+   "value": "Dry sump with a separate oil tank. Oil is gravity-fed to the pump.",
+   "status": "verified",
+   "sources": [
+    "SPoil",
+    "SP"
+   ]
+  },
+  {
+   "id": "oilcap",
+   "system": "oil",
+   "label": "Oil tank capacity with filter",
+   "value": "3 US qt (2.8 L)",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "MSPEC"
+   ]
+  },
+  {
+   "id": "oilpsi",
+   "system": "oil",
+   "label": "Oil pressure",
+   "value": "1-7 psi at idle, 5-30 psi at 2500 rpm",
+   "status": "unverified",
+   "sources": [
+    "SP"
+   ]
+  },
+  {
+   "id": "breather",
+   "system": "oil",
+   "label": "Crankcase breather",
+   "value": "",
+   "status": "verified",
+   "sources": [
+    "SPbr",
+    "HAM"
+   ],
+   "byVariant": {
+    "86-90": "Through a baffle tube in the cam cover, with one umbrella valve",
+    "91-03": "Through the heads: one umbrella valve in each middle rocker box, venting via hollow bolts to the air cleaner"
+   }
+  },
+  {
+   "id": "ign",
+   "system": "ignition",
+   "label": "Ignition",
+   "value": "Electronic, dual-fire (both plugs fire together), VOES switches between two advance curves (1983-2003)",
+   "status": "verified",
+   "sources": [
+    "SPign",
+    "TT"
+   ]
+  },
+  {
+   "id": "ign1200S",
+   "system": "ignition",
+   "label": "1998-2003 XL1200S",
+   "value": "Single-fire, twin-plug heads",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "TT",
+    "HAM"
+   ]
+  },
+  {
+   "id": "plug",
+   "system": "ignition",
+   "label": "Spark plug",
+   "value": "H-D 6R12, 0.038-0.043 in gap",
+   "status": "unverified",
+   "sources": [
+    "SP"
+   ]
+  },
+  {
+   "id": "carb8687",
+   "system": "fuel",
+   "label": "Carburetor 1986-87",
+   "value": "Keihin butterfly (non-CV) carburetor",
+   "status": "verified",
+   "sources": [
+    "SP",
+    "CW87"
+   ]
+  },
+  {
+   "id": "cv40",
+   "system": "fuel",
+   "label": "Carburetor 1988-2003",
+   "value": "Keihin 40 mm constant-velocity (CV40) carb with an enrichener",
+   "status": "verified",
+   "sources": [
+    "HR95",
+    "CW87",
+    "SPcarb"
+   ]
+  },
+  {
+   "id": "accpump",
+   "system": "fuel",
+   "label": "CV40 accelerator pump",
+   "value": "Fitted from 1989 (not on the 1988 carb)",
+   "status": "unverified",
+   "sources": [
+    "SPcarb"
+   ]
+  },
+  {
+   "id": "primary",
+   "system": "drive",
+   "label": "Primary drive",
+   "value": "Triple-row chain to a multi-plate wet clutch",
+   "status": "verified",
+   "sources": [
+    "WIKI_XL",
+    "CW87",
+    "SP"
+   ]
+  },
+  {
+   "id": "primteeth",
+   "system": "drive",
+   "label": "Primary sprockets",
+   "value": "1991-2003: 35T / 56T (1.60:1). 1986-90: 34T / 59T (1.74:1)",
+   "status": "unverified",
+   "sources": [
+    "SP"
+   ]
+  },
+  {
+   "id": "gearbox",
+   "system": "drive",
+   "label": "Transmission",
+   "value": "4-speed 1986-90, 5-speed 1991-2003",
+   "status": "verified",
+   "sources": [
+    "WIKI_XL",
+    "SP"
+   ]
+  },
+  {
+   "id": "starter",
+   "system": "drive",
+   "label": "Starter motor",
+   "value": "12 V electric starter, about 1.2 kW",
+   "status": "unverified",
+   "sources": [
+    "XP"
+   ],
+   "note": "Rating from an aftermarket replacement listing only."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sportster Evo Engine Explorer (1986–2003 883/1200)</title>
+<meta name="description" content="Interactive 3D teardown of the carbureted Harley-Davidson Sportster Evolution engine (1986–2003, 883/1200) with sourced specs.">
+<meta name="theme-color" content="#0d0f12">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<div id="app">
+  <canvas id="c"></canvas>
+  <header id="top">
+    <div class="brand"><span class="dot"></span><div><b>Sportster Evo</b><small>1986–2003 carbureted · teardown</small></div></div>
+    <div class="seg" id="variant" role="group" aria-label="Displacement">
+      <button data-v="883" class="on">883</button><button data-v="1200">1200</button>
+    </div>
+  </header>
+
+  <div id="isoBar" hidden>
+    <button id="backBtn" class="pill strong">← Full engine</button>
+    <span id="isoName"></span>
+  </div>
+
+  <aside id="info" hidden>
+    <div class="grab"></div>
+    <div class="infoHead">
+      <div><small id="infoSys"></small><h2 id="infoName"></h2></div>
+      <button id="infoClose" class="icon" aria-label="Close">✕</button>
+    </div>
+    <p id="infoFn"></p>
+    <div id="infoSpecs"></div>
+    <div id="infoSrc"></div>
+  </aside>
+
+  <aside id="list" hidden>
+    <div class="infoHead"><h2>Parts</h2><button id="listClose" class="icon" aria-label="Close">✕</button></div>
+    <input id="search" type="search" placeholder="Search parts…" autocomplete="off">
+    <div id="listBody"></div>
+  </aside>
+
+  <footer id="dock">
+    <label class="slider"><span>Explode</span><input id="explode" type="range" min="0" max="1" step="0.001" value="0"></label>
+    <div class="btns">
+      <button id="partsBtn" class="pill">☰ Parts</button>
+      <button id="crankBtn" class="pill">▶ Turn crank</button>
+      <button id="specBtn" class="pill">Specs</button>
+      <button id="resetBtn" class="pill">Reset</button>
+    </div>
+  </footer>
+
+  <div id="specSheet" hidden>
+    <div class="sheet">
+      <div class="infoHead"><h2>Spec sheet</h2><button id="specClose" class="icon" aria-label="Close">✕</button></div>
+      <p class="muted">A value is <span class="badge ok">verified</span> only when at least two independent sources agree. A value with one source is <span class="badge warn">unverified</span>. 3D proportions are approximate except for the dimensions cited below (bore, stroke, rod length, pin, valves).</p>
+      <div id="specTable"></div>
+    </div>
+  </div>
+  <div id="hint">Drag to orbit · pinch or scroll to zoom · tap a part to isolate it</div>
+  <div id="loading">Loading engine…</div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
